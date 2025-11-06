@@ -1,0 +1,4 @@
+# Ignore all log files and any cache/dev directories anywhere
+**/*.log
+**/cache/
+**/dev/
