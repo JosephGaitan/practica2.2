@@ -1,7 +1,32 @@
-/* Note: HTML developer mistakenly edited CSS here to simulate conflict */
-/* Subtask placeholder for CSS file exists */
+/* Resolved CSS after merge conflict */
+/* Base reset */
+* { box-sizing: border-box; }
+/* Global body styles */
+body { margin: 0; font-family: Arial, sans-serif; background-color: lightgreen; }
 
-/* Global styles */
-body {
-  background-color: lightblue; /* Intentional value to cause conflict */
+/* Header and Footer styles */
+header {
+  background: #222;
+  color: #fff;
+  padding: 16px;
+}
+header nav a {
+  color: #fff;
+  margin-right: 12px;
+  text-decoration: none;
+}
+footer {
+  background: #f1f1f1;
+  color: #333;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Body content styles */
+main {
+  padding: 24px;
+}
+section {
+  max-width: 960px;
+  margin: 0 auto;
 }
