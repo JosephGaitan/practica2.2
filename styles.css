@@ -2,3 +2,21 @@
 /* Base reset */
 * { box-sizing: border-box; }
 body { margin: 0; font-family: Arial, sans-serif; }
+
+/* Subtask 2: Header and Footer styles */
+header {
+  background: #222;
+  color: #fff;
+  padding: 16px;
+}
+header nav a {
+  color: #fff;
+  margin-right: 12px;
+  text-decoration: none;
+}
+footer {
+  background: #f1f1f1;
+  color: #333;
+  padding: 12px;
+  text-align: center;
+}
