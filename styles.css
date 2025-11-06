@@ -1,0 +1,7 @@
+/* Note: HTML developer mistakenly edited CSS here to simulate conflict */
+/* Subtask placeholder for CSS file exists */
+
+/* Global styles */
+body {
+  background-color: lightblue; /* Intentional value to cause conflict */
+}
