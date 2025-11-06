@@ -1,0 +1,4 @@
+/* Subtask 1: Define CSS base structure */
+/* Base reset */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; }
